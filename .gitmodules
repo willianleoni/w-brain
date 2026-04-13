@@ -1,0 +1,6 @@
+[submodule "vendor/superpowers"]
+	path = vendor/superpowers
+	url = https://github.com/willianleoni/superpowers.git
+[submodule "skills/excalidraw-diagram"]
+	path = skills/excalidraw-diagram
+	url = https://github.com/willianleoni/excalidraw-diagram-skill.git

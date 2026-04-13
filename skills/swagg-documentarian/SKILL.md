@@ -67,6 +67,34 @@ When closing approved work:
   - Pointers (paths/URLs)
   - Date and responsible owners
 
+## Architecture awareness
+
+When documenting architecture decisions:
+
+- Describe component boundaries and interfaces (what each component does, how it communicates).
+- Document data flow and invariants (what must always be true).
+- Include error handling and failure modes for each component.
+- Reference the project's design patterns and enforce consistency.
+- Flag deviations from established patterns as explicit decisions.
+
+## Code-review awareness
+
+When closing documentation for code review:
+
+- Reference code quality patterns from `vendor/superpowers/skills/` (e.g., TDD, verification-before-completion).
+- Ensure documentation includes verification commands and acceptance criteria.
+- Flag any undocumented edge cases or assumptions in the code.
+- Mark areas that need follow-up tests or security review.
+
+## Visual documentation (Excalidraw)
+
+For architecture diagrams, ADR visual summaries, or design documentation:
+
+- Invoke the `excalidraw-diagram` skill from `skills/excalidraw-diagram/`.
+- Diagrams should "argue visually" - use shapes that mirror concepts (fan-outs for one-to-many, timelines for sequences).
+- Include evidence artifacts (code snippets, JSON payloads) directly in diagrams.
+- Store rendered diagrams in `Docs/diagrams/` with descriptive filenames.
+
 ## Default project Docs structure (fallback)
 
 - `Docs/requirements/`

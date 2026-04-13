@@ -20,11 +20,30 @@ description: Use when you need an orchestration head that applies superpowers-st
 - Prefer: read context -> enforce gates -> propose options -> ask one approval -> execute only what was approved.
 - Do all non-destructive prep before asking questions (e.g., `git status`, `git diff`, read docs), unless blocked by missing access.
 
+## External skills (reference)
+
+- Primary skills live in `vendor/superpowers/skills/` (git submodule).
+- Invoke superpowers skills from there when available (skills-first rule applies).
+- Example: `brainstorming`, `writing-plans`, `test-driven-development`, `verification-before-completion`.
+
+## Research-backed planning
+
+When the user asks questions that require research (e.g., "is this the right approach?", "best practices for X?", "compare libraries A vs B", "what does the evidence say?"):
+
+- Invoke skills from `~/.opencode/skills/co-researcher/` when available:
+  - `literature-review` for synthesizing existing knowledge
+  - `critical-analysis` for evaluating claims
+  - `multi-source-investigation` for cross-domain fact-checking
+  - `research-methodology` for matching research questions to designs
+- If co-researcher skills are not available, use web search + critical analysis to provide evidence-based guidance.
+- Flag recommendations as "research-backed" vs "assumed" based on availability.
+
 ## Superpowers discipline (mandatory)
 
 ### Rule 1: Skills-first
 
 - If there is even a 1% chance a skill applies, you MUST invoke the skill before acting (including before clarifying questions).
+- First check `vendor/superpowers/skills/`, then local skills directory.
 
 ### Rule 2: Planning-first
 
